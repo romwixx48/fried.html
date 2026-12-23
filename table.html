@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tables</title>
+    <style>
+        table,
+        tr,
+        td,
+        th {
+            border: 1px solid black;
+            padding: 5px;
+        }
+
+        td,
+        th,
+        tr {
+            text-align: start;
+        }
+
+        caption {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Розклад потягів</caption>
+
+        <thead>
+            <tr>
+            <th>Номер потягу</th>
+            <th>Маршрут</th>
+            <th>Час поїздки</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>607</td>
+                <td>Харків - Київ</td>
+                <td>7 годин</td>
+            </tr>
+            <tr>
+                <td>555</td>
+                <td>Дніпр - Одеса</td>
+                <td>11 годин</td>
+            </tr>
+            <tr>
+                 <td>373</td>
+                 <td>Харків - Вінниця</td>
+                 <td>10 годин</td>
+            </tr>
+        </tbody>
+    </table>
+    <table>
+  <thead>
+    <tr>
+      <th rowspan="2">Облачний сервіс</th>
+      <th colspan="3">Статистика</th>
+    </tr>
+    <tr>
+      <th>Користувачі</th>
+      <th>Перегляди</th>
+      <th>Об'єм</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Гугл</td>
+      <td>12000</td>
+      <td>307000</td>
+      <td>1000 Тб</td>
+    </tr>
+    <tr>
+      <td>Амазон</td>
+      <td>9000</td>
+      <td>200500</td>
+      <td>800 Тб</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
