@@ -28,7 +28,7 @@
           target="_blank"
           aria-label="Instagram"
         >
-          <img src="./photos/Inst.svg" alt="Instagram Icon" />
+          <img src="./photos/Inst.svg" alt="Instagram Icon">
         </a>
       </li>
       <li>
@@ -37,7 +37,7 @@
           target="_blank"
           aria-label="Facebook"
         >
-          <img src="./photos/Facebook.svg" alt="Facebook Icon" />
+          <img src="./photos/Facebook.svg" alt="Facebook Icon">
         </a>
       </li>
       <li>
@@ -46,7 +46,7 @@
           target="_blank"
           aria-label="TikTok"
         >
-          <img src="./photos/TikTok.svg" alt="TikTok Icon" />
+          <img src="./photos/TikTok.svg" alt="TikTok Icon">
         </a>
       </li>
       <li>
@@ -55,7 +55,7 @@
           target="_blank"
           aria-label="YouTube"
         >
-          <img src="./photos/YouTube.svg" alt="YouTube Icon" />
+          <img src="./photos/YouTube.svg" alt="YouTube Icon">
         </a>
       </li>
     </ul>
@@ -65,7 +65,7 @@
     <div>
       <h1>Забудь про дієти — <span>лови хруст</span></h1>
       <p>Золота скоринка, яка перезавантажує день. Відбірна картопля з високим вмістом крохмалю, обсмажена до ідеального хрусту з часником і зеленню.</p>
-      <button>Замовити зараз</button>
+      <button type="button">Замовити зараз</button>
     </div>
     <div>
       <img src="./photos/potato.jpg" alt="Смажена картопля FRIED" width="600">
@@ -111,7 +111,7 @@
           <span>89 грн</span>
           <s>115 грн</s>
         </p>
-        <button>Замовити</button>
+        <button type="button">Замовити</button>
       </div>
     </article>
 
@@ -128,7 +128,7 @@
           <span>99 грн</span>
           <s>125 грн</s>
         </p>
-        <button>Замовити</button>
+        <button type="button">Замовити</button>
       </div>
     </article>
 
@@ -145,7 +145,7 @@
           <span>119 грн</span>
           <s >145 грн</s>
         </p>
-        <button>Замовити</button>
+        <button type="button">Замовити</button>
       </div>
     </article>
 
@@ -162,7 +162,7 @@
           <span>109 грн</span>
           <s>135 грн</s>
         </p>
-        <button>Замовити</button>
+        <button type="button">Замовити</button>
       </div>
     </article>
   </div>
@@ -193,10 +193,95 @@
           </div>
         </div>
 </section>
+<section>
+  <div>
+    <h2><span>Є запитання</span> на думці? Допоможемо</h2>
 
+    <form>
+      <div>
+        <label>Ім’я</label>
+        <input
+          type="text"
+          id="user-name"
+          name="name"
+          placeholder="Введіть ваше ім’я"
+          required>
+      </div>
+
+      <div>
+        <label>Телефон або email</label>
+        <input
+          type="text"
+          id="user-contact"
+          name="contact"
+          placeholder="Наприклад, +380501234567 або hello@hrustim.ua"
+          required>
+      </div>
+
+      <div>
+        <label>Запитання</label>
+        <textarea
+          id="user-question"
+          name="question"
+          rows="4"
+          placeholder="Введіть ваше запитання про смаки, інгредієнти або доставку"
+          required>
+        </textarea>
+      </div>
+      <button type="button">Надіслати</button>
+    </form>
+  </div>
+</section>
 </body> 
-<footer>
-  <nav>
+<footer class="footer">
+  <div>
+    <div>
+      <a><strong>FRIED</strong></a>
+      <p>
+        Забудь про дієти — лови хруст. Гаряча смажена картопля з добірного крохмалю, спецій та свіжої зелені.
+      </p>
+     <ul class="social-links">
+      <li>
+        <a
+          href="https://www.instagram.com/"
+          target="_blank"
+          aria-label="Instagram"
+        >
+          <img src="./photos/Inst.svg" alt="Instagram Icon">
+        </a>
+      </li>
+      <li>
+        <a
+          href="https://www.facebook.com/"
+          target="_blank"
+          aria-label="Facebook"
+        >
+          <img src="./photos/Facebook.svg" alt="Facebook Icon">
+        </a>
+      </li>
+      <li>
+        <a
+          href="https://www.tiktok.com/"
+          target="_blank"
+          aria-label="TikTok"
+        >
+          <img src="./photos/TikTok.svg" alt="TikTok Icon">
+        </a>
+      </li>
+      <li>
+        <a
+          href="https://www.youtube.com/"
+          target="_blank"
+          aria-label="YouTube"
+        >
+          <img src="./photos/YouTube.svg" alt="YouTube Icon">
+        </a>
+      </li>
+    </ul>
+    </div>
+    <div>
+      <h3>Меню</h3>
+      <nav>
       <ul>
         <li><a href="#top">Головна</a></li>
         <li><a href="#about">Про нас</a></li>
@@ -204,5 +289,16 @@
         <li><a href="#process">Процесс</a></li>
       </ul>
     </nav>
-    </footer>
-</html>
+    </div>
+    <div>
+      <h3>Контакти</h3>
+      <ul>
+        <li><a href="tel:+380501234567">+38(050)058-44-83</a></li>
+        <li><a href="mailto:Fried@gmail.com">Fried@gmail.com</a></li>
+        <li>вул. Пр. Науки, 56, Харків</li>
+        <li>Щодня: 10:00 – 23:00</li>
+      </ul>
+    </div>
+  </div>
+  </footer>
+  </html>
